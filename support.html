@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TableDrop Support: Contact, Cancel a Plan, Refunds</title>
+  <meta name="description" content="Get help with TableDrop, the browser extension that exports social comments and Google Maps reviews to CSV, Excel, or JSON. Email support, cancel a Pro or Agency plan yourself in the Stripe billing page, and read the refund terms.">
+  <link rel="canonical" href="https://benthepythondev00.github.io/tabledrop-extension/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TableDrop Support: Contact, Cancel a Plan, Refunds">
+  <meta property="og:description" content="Email support, self-serve cancellation in the Stripe billing page, and plain refund terms for TableDrop.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/tabledrop-extension/support.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='%231D4ED8'/%3E%3Crect x='12' y='13' width='40' height='28' rx='4' fill='%23FFFFFF'/%3E%3Crect x='12' y='13' width='40' height='9' rx='4' fill='%23DBEAFE'/%3E%3Cline x1='12' y1='22' x2='52' y2='22' stroke='%231D4ED8' stroke-width='2'/%3E%3Cline x1='26' y1='13' x2='26' y2='41' stroke='%23CBD5E1' stroke-width='1.5'/%3E%3Ccircle cx='46' cy='46' r='11' fill='%230F172A' stroke='%23FFFFFF' stroke-width='2.5'/%3E%3Cpath d='M46 40v10m0 0l-4-4m4 4l4-4' fill='none' stroke='%23FFFFFF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://benthepythondev00.github.io/tabledrop-extension/support.html#page",
+        "name": "TableDrop Support",
+        "url": "https://benthepythondev00.github.io/tabledrop-extension/support.html",
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "TableDrop: Social & Review Exporter",
+          "applicationCategory": "BrowserApplication",
+          "operatingSystem": "Chrome, Firefox",
+          "url": "https://benthepythondev00.github.io/tabledrop-extension/"
+        },
+        "mainEntity": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "benthepythondev0@gmail.com",
+          "availableLanguage": ["English"]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "TableDrop", "item": "https://benthepythondev00.github.io/tabledrop-extension/"},
+          {"@type": "ListItem", "position": 2, "name": "Support", "item": "https://benthepythondev00.github.io/tabledrop-extension/support.html"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I cancel a TableDrop Pro or Agency subscription?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Click Cancel plan at the bottom of the TableDrop popup, or open https://billing.stripe.com/p/login/fZucN7alKeAxgh8fmU9AA00. Enter the email you paid with, open the sign-in link Stripe sends you, and click Cancel plan. The plan stays active until the end of the month you paid for and is not charged again."}
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my card statement say LISTINGRAIL?",
+            "acceptedAnswer": {"@type": "Answer", "text": "TableDrop is sold through the Stripe account named Listingrail, so Stripe pages and card statements show LISTINGRAIL. It is the same seller. Email benthepythondev0@gmail.com if you do not recognise a charge."}
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund for TableDrop?",
+            "acceptedAnswer": {"@type": "Answer", "text": "If an export fails because a platform changed its page and we cannot fix it within 14 days of your purchase, email benthepythondev0@gmail.com for a full refund of that payment."}
+          },
+          {
+            "@type": "Question",
+            "name": "How much does TableDrop cost?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Free covers 250 exported rows a month with unlimited preview. Pro is $9 a month for 10,000 rows, Agency is $29 a month for 100,000 rows, and a one-time $9 pack adds 3,000 rows that never expire."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --surface-muted: #eef2f7;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #475569;
+      --border: #cbd5e1;
+      --border-subtle: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #dbeafe;
+      --accent-ink: #1e3a8a;
+      --font-display: 'Archivo', 'DejaVu Sans', sans-serif;
+      --font-body: 'Source Sans 3', 'DejaVu Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', 'DejaVu Sans Mono', monospace;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --max-w: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--ink); scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: var(--accent-soft); color: var(--accent-ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: var(--accent-hover); }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.85em;
+      background: var(--surface-muted);
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      overflow-wrap: anywhere;
+    }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--accent); color: #fff; padding: 10px 16px; font-weight: 600; z-index: 100; }
+    .skip-link:focus { left: 16px; top: 12px; border-radius: var(--radius-sm); }
+    .wrap { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    .site-header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; flex-wrap: wrap; padding: 10px 0; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; letter-spacing: -0.02em; }
+    .brand svg { width: 30px; height: 30px; flex: none; }
+    .nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; font-size: 0.9375rem; font-weight: 600; }
+    .nav-links a { color: var(--ink-secondary); text-decoration: none; padding: 4px 0; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--accent); }
+    .nav-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--accent); }
+
+    .intro { background: var(--surface); border-bottom: 1px solid var(--border); padding: 52px 0 44px; }
+    .intro-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+    h1 {
+      margin: 0 0 16px;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.4vw, 2.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .lead { margin: 0; font-size: 1.0625rem; color: var(--ink-secondary); max-width: 56ch; }
+
+    .contact-panel { border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--bg); padding: 22px 24px; }
+    .contact-panel h2 { font-size: 1rem; margin: 0 0 6px; }
+    .contact-email {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-color: var(--border);
+      text-decoration-thickness: 2px;
+      overflow-wrap: anywhere;
+      margin: 2px 0 10px;
+    }
+    .contact-email:hover { color: var(--accent); text-decoration-color: currentColor; }
+    .contact-panel p { margin: 0; color: var(--ink-secondary); font-size: 0.95rem; }
+    .contact-panel p + p { margin-top: 8px; }
+
+    .section { padding: 52px 0; border-bottom: 1px solid var(--border-subtle); }
+    .section-alt { background: var(--surface); }
+    h2 {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    h3 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.01em; }
+    .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+    .prose { max-width: 66ch; }
+    .prose p { margin: 0 0 14px; color: var(--ink-secondary); }
+
+    .steps { list-style: none; counter-reset: step; margin: 0 0 22px; padding: 0; border-top: 1px solid var(--border); }
+    .steps li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-secondary);
+    }
+    .steps li::before {
+      content: counter(step);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.125rem;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.5;
+    }
+    .steps strong { color: var(--ink); }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 0 20px; border-radius: var(--radius-sm);
+      background: var(--accent); color: #fff; font-weight: 600; font-size: 0.95rem;
+      text-decoration: none; border: 1px solid var(--accent);
+      transition: background-color 160ms ease;
+    }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    .note { font-size: 0.9rem; color: var(--ink-muted); margin: 12px 0 0; }
+
+    .facts { margin: 0; border-top: 1px solid var(--border); }
+    .facts div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .facts dt { font-weight: 700; color: var(--ink); }
+    .facts dd { margin: 0; color: var(--ink-secondary); font-variant-numeric: tabular-nums; }
+
+    .checklist { margin: 0 0 14px; padding-left: 20px; color: var(--ink-secondary); }
+    .checklist li { margin-bottom: 6px; }
+
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; }
+    .faq-item p { margin: 0; color: var(--ink-secondary); font-size: 0.95rem; }
+
+    .site-footer { padding: 32px 0 44px; color: var(--ink-muted); font-size: 0.9rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .footer-inner p { margin: 0 0 6px; }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .intro-grid, .split, .faq-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      .intro { padding: 32px 0 32px; }
+      .section { padding: 36px 0; }
+      .nav-links { gap: 14px; font-size: 0.875rem; }
+      .facts div { grid-template-columns: 1fr; gap: 2px; }
+      .btn-primary { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="3" y="3" width="58" height="58" rx="13" fill="#1D4ED8"/>
+          <rect x="12" y="13" width="40" height="28" rx="4" fill="#FFFFFF"/>
+          <rect x="12" y="13" width="40" height="9" rx="4" fill="#DBEAFE"/>
+          <line x1="12" y1="22" x2="52" y2="22" stroke="#1D4ED8" stroke-width="2"/>
+          <line x1="12" y1="29" x2="52" y2="29" stroke="#CBD5E1" stroke-width="1.5"/>
+          <line x1="12" y1="35" x2="52" y2="35" stroke="#CBD5E1" stroke-width="1.5"/>
+          <line x1="26" y1="13" x2="26" y2="41" stroke="#CBD5E1" stroke-width="1.5"/>
+          <circle cx="46" cy="46" r="11" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5"/>
+          <path d="M46 40v10m0 0l-4-4m4 4l4-4" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>TableDrop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./#platforms">Platforms</a>
+        <a href="./#pricing">Pricing</a>
+        <a href="./#privacy">Privacy Policy</a>
+        <a href="./#faq">FAQ</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="intro">
+      <div class="wrap intro-grid">
+        <div>
+          <h1>TableDrop support</h1>
+          <p class="lead">
+            TableDrop is a Chrome and Firefox extension that exports comments, nested replies and reviews from
+            TikTok, Instagram, YouTube, Facebook and Google Maps to CSV, Excel or JSON. This page covers how to reach
+            us, how to cancel a paid plan yourself, and what we refund.
+          </p>
+        </div>
+        <aside class="contact-panel" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Email support</h2>
+          <a class="contact-email" href="mailto:benthepythondev0@gmail.com?subject=TableDrop%20support">benthepythondev0@gmail.com</a>
+          <p>One inbox for bugs, broken exports after a site change, billing questions, refunds and privacy requests.</p>
+          <p>A person reads every message. There is no chatbot and no ticket form.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="cancel" class="section">
+      <div class="wrap split">
+        <div class="prose">
+          <h2>Cancel a Pro or Agency plan</h2>
+          <p>
+            You do not need to email anyone to cancel. Billing runs on Stripe, and Stripe's own billing page lets you
+            cancel, download invoices and change your card.
+          </p>
+          <ol class="steps">
+            <li><span>In the TableDrop popup, click <strong>Cancel plan</strong> at the bottom, or use the button below.</span></li>
+            <li><span>Enter the <strong>email you paid with</strong> and click <strong>Send</strong>.</span></li>
+            <li><span>Open the sign-in link Stripe emails you. It works once and expires after a short time.</span></li>
+            <li><span>Click <strong>Cancel plan</strong> and confirm.</span></li>
+          </ol>
+          <a class="btn-primary" href="https://billing.stripe.com/p/login/fZucN7alKeAxgh8fmU9AA00" rel="noopener noreferrer">Open the Stripe billing page</a>
+          <p class="note">
+            No email arrives? Check spam, then write to us from the address you paid with and we cancel it for you.
+          </p>
+        </div>
+        <div>
+          <h2>Billing facts</h2>
+          <dl class="facts">
+            <div><dt>Renewal</dt><dd>Pro and Agency renew monthly on the day you subscribed, until you cancel.</dd></div>
+            <div><dt>After cancelling</dt><dd>Your plan stays active to the end of the month you paid for. You are not charged again.</dd></div>
+            <div><dt>3,000-row pack</dt><dd>One payment of $9. Nothing renews and there is nothing to cancel.</dd></div>
+            <div><dt>Statement name</dt><dd>Card statements and Stripe pages show <strong>LISTINGRAIL</strong>, the Stripe account TableDrop is sold through.</dd></div>
+            <div><dt>Seller</dt><dd>Ben, independent developer based in Bulgaria (EU).</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="refunds" class="section section-alt">
+      <div class="wrap split">
+        <div class="prose">
+          <h2>Refunds</h2>
+          <p>
+            TableDrop reads each platform's page as you see it. When TikTok, Instagram, YouTube, Facebook or Google
+            Maps change their layout, an export can come back empty until we update the extension.
+          </p>
+          <p>
+            If an export fails for that reason within 14 days of a purchase and we cannot fix it, email us and we refund
+            that payment in full. Charges you do not recognise: write to us first, we answer and refund mistakes.
+          </p>
+        </div>
+        <div class="prose">
+          <h2>Reporting a broken export</h2>
+          <p>Include these three things so we can reproduce it:</p>
+          <ul class="checklist">
+            <li>The platform and the kind of page (a video, a post, a place's reviews).</li>
+            <li>The message the popup showed, word for word.</li>
+            <li>Your browser and its version, from <code>chrome://version</code> or <code>about:support</code>.</li>
+          </ul>
+          <p>Please do not attach exported files. They contain other people's comments and we do not need them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <h2>Common questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>How much does TableDrop cost?</h3>
+            <p>Free covers 250 exported rows a month with unlimited preview and no account. Pro is $9 a month for 10,000 rows, Agency is $29 a month for 100,000 rows, and a one-time $9 pack adds 3,000 rows that never expire.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does previewing use up my free rows?</h3>
+            <p>No. Rows only count when you click Download. Scanning, filtering, pausing and stopping a capture are free.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you see the comments I export?</h3>
+            <p>No. Scanning and file creation happen inside your browser and the file goes straight to your device. Details are in the <a href="./#privacy">privacy policy</a>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why does my statement say LISTINGRAIL?</h3>
+            <p>That is the name of the Stripe account TableDrop is sold through. If a charge looks wrong, email us before disputing it and we sort it out directly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p><strong>TableDrop: Social &amp; Review Exporter</strong></p>
+        <p>Support: <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./#pricing">Pricing</a>
+        <a href="./#privacy">Privacy Policy</a>
+        <a href="#cancel">Cancel a plan</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
