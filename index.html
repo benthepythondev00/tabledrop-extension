@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TableDrop: Social &amp; Review Exporter | Privacy Policy, Schema &amp; Support</title>
+  <meta name="description" content="TableDrop is a Chrome and Firefox extension to export Instagram comments, save YouTube comments to CSV with nested replies, and run a local Google Maps review exporter to CSV, Excel, or JSON. Free preview, 250 free exported rows/month, and Chrome Web Store Limited Use compliant.">
+  <link rel="canonical" href="https://benthepythondev00.github.io/tabledrop-extension/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TableDrop: Social &amp; Review Exporter">
+  <meta property="og:description" content="Export TikTok, Instagram, YouTube, Facebook comments and Google Maps reviews to CSV, Excel, or JSON in one click. Runs locally in your browser with no account required.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/tabledrop-extension/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TableDrop: Social &amp; Review Exporter">
+  <meta name="twitter:description" content="Export comments, nested replies, and Google Maps reviews to UTF-8 BOM CSV, Excel, or JSON in one click. Free 250 exported rows/month.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='%231D4ED8'/%3E%3Crect x='12' y='13' width='40' height='28' rx='4' fill='%23FFFFFF'/%3E%3Crect x='12' y='13' width='40' height='9' rx='4' fill='%23DBEAFE'/%3E%3Cline x1='12' y1='22' x2='52' y2='22' stroke='%231D4ED8' stroke-width='2'/%3E%3Cline x1='26' y1='13' x2='26' y2='41' stroke='%23CBD5E1' stroke-width='1.5'/%3E%3Ccircle cx='46' cy='46' r='11' fill='%230F172A' stroke='%23FFFFFF' stroke-width='2.5'/%3E%3Cpath d='M46 40v10m0 0l-4-4m4 4l4-4' fill='none' stroke='%23FFFFFF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TableDrop: Social & Review Exporter",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome, Firefox",
+    "url": "https://benthepythondev00.github.io/tabledrop-extension/",
+    "description": "Browser extension that exports comments, nested replies, posts, and reviews from TikTok, Instagram, YouTube, Facebook, and Google Maps to UTF-8 BOM CSV, Excel (XLSX), or JSON locally in the active browser tab.",
+    "softwareVersion": "1.0.0",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Unlimited local preview and 250 exported rows per month including nested replies and expanded Google Maps reviews, with no account required."
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "9",
+        "priceCurrency": "USD",
+        "description": "10,000 exported rows per month across all 5 platforms billed monthly via Stripe with one-click Customer Portal cancellation."
+      },
+      {
+        "@type": "Offer",
+        "name": "Agency",
+        "price": "29",
+        "priceCurrency": "USD",
+        "description": "100,000 exported rows per month across all 5 platforms billed monthly via Stripe."
+      },
+      {
+        "@type": "Offer",
+        "name": "One-Time 3,000-Row Pack",
+        "price": "9",
+        "priceCurrency": "USD",
+        "description": "3,000 exported rows that never expire, billed once via Stripe."
+      }
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Ben",
+      "email": "mailto:benthepythondev0@gmail.com"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --surface-muted: #eef2f7;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #475569;
+      --border: #cbd5e1;
+      --border-subtle: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #dbeafe;
+      --accent-ink: #1e3a8a;
+      --ok: #15803d;
+      --ok-soft: #dcfce7;
+      --font-display: 'Archivo', 'DejaVu Sans', sans-serif;
+      --font-body: 'Source Sans 3', 'Noto Sans Arabic', 'DejaVu Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', 'DejaVu Sans Mono', monospace;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      top: 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.875em;
+      background: var(--surface-muted);
+      color: var(--ink);
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand svg {
+      width: 30px;
+      height: 30px;
+      flex: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 0.9375rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .lead-definition {
+      margin: 0 0 22px;
+      font-size: 1.0625rem;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+
+    .fact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin: 0 0 26px;
+      padding: 12px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      list-style: none;
+    }
+
+    .fact-bar li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .fact-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex: none;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      transition: background-color 160ms ease, transform 120ms ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      transition: background-color 160ms ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-muted);
+      color: var(--ink);
+    }
+
+    /* Interactive Sample Workbench Sheet */
+    .sheet {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      overflow: hidden;
+      box-shadow: 0 12px 30px -16px rgba(15, 23, 42, 0.18);
+    }
+
+    .sheet-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .sheet-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .format-tabs {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+    }
+
+    .format-tab {
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .format-tab[aria-selected="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .sheet-scroll {
+      overflow-x: auto;
+    }
+
+    .sheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8125rem;
+      text-align: left;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sheet-table th {
+      background: var(--bg);
+      color: var(--ink-muted);
+      font-weight: 700;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+    }
+
+    .sheet-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--ink);
+      vertical-align: top;
+    }
+
+    .sheet-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .reply-indent {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .sheet-code {
+      margin: 0;
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--surface);
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .sheet-foot {
+      padding: 9px 14px;
+      background: var(--bg);
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background: var(--surface);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-family: var(--font-display);
+      font-size: 1.075rem;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .section-intro {
+      margin: 0 0 28px;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+      font-size: 1rem;
+    }
+
+    /* Platform Ledger */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .platform-row {
+      background: var(--surface);
+      padding: 18px 20px;
+    }
+
+    .platform-row-wide {
+      grid-column: span 2;
+    }
+
+    .platform-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink);
+      margin: 0 0 6px;
+    }
+
+    .platform-desc {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Schema list */
+    .schema-list {
+      margin: 24px 0 0;
+      padding: 16px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .schema-list p {
+      margin: 0 0 10px;
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+    }
+
+    .schema-cols {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Data tables (Comparison & Pricing) */
+    .data-table-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      overflow-x: auto;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .data-table th {
+      padding: 13px 16px;
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--ink);
+    }
+
+    .data-table td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+
+    .data-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .data-table td.col-lead {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .data-table .td-highlight {
+      background: #f0f5ff;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .status-yes {
+      color: var(--ok);
+      font-weight: 700;
+    }
+
+    .table-footnote {
+      margin: 12px 0 0;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* Privacy policy layout */
+    .privacy-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .prose {
+      max-width: 68ch;
+    }
+
+    .prose p {
+      margin: 0 0 14px;
+      color: var(--ink-secondary);
+    }
+
+    .prose ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+    }
+
+    .prose li {
+      margin-bottom: 8px;
+    }
+
+    .limited-use-box {
+      padding: 18px 20px;
+      background: var(--accent-soft);
+      border: 1px solid #93c5fd;
+      border-radius: var(--radius-md);
+      margin: 20px 0;
+      color: var(--accent-ink);
+    }
+
+    .limited-use-box strong {
+      display: block;
+      font-family: var(--font-display);
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .limited-use-box p {
+      margin: 0;
+      color: var(--accent-ink);
+    }
+
+    .summary-aside {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--bg);
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    .summary-aside h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .summary-aside dl {
+      margin: 0;
+    }
+
+    .summary-aside dt {
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 12px;
+    }
+
+    .summary-aside dt:first-child {
+      margin-top: 0;
+    }
+
+    .summary-aside dd {
+      margin: 2px 0 0;
+      color: var(--ink-secondary);
+    }
+
+    /* FAQ side-by-side grid (all answers visible to users and crawlers) */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 36px;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 36px 0 48px;
+      background: var(--bg);
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-meta p {
+      margin: 0 0 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .privacy-grid,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-row-wide {
+        grid-column: span 1;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 0 16px;
+      }
+
+      .hero {
+        padding: 32px 0 36px;
+      }
+
+      .section {
+        padding: 38px 0;
+      }
+
+      .nav-links {
+        gap: 8px 12px;
+        font-size: 0.84rem;
+      }
+
+      .sheet-table th,
+      .sheet-table td {
+        padding: 7px 8px;
+        font-size: 0.75rem;
+      }
+
+      .sheet-table th:first-child,
+      .sheet-table td:first-child {
+        display: none;
+      }
+
+      /* Stack comparison & pricing tables cleanly at 390px without horizontal clipping */
+      .responsive-stack thead {
+        display: none;
+      }
+
+      .responsive-stack,
+      .responsive-stack tbody,
+      .responsive-stack tr,
+      .responsive-stack td {
+        display: block;
+        width: 100%;
+      }
+
+      .responsive-stack tr {
+        border-bottom: 1px solid var(--border);
+        padding: 12px 14px;
+      }
+
+      .responsive-stack tbody tr:last-child {
+        border-bottom: 0;
+      }
+
+      .responsive-stack td {
+        padding: 5px 0;
+        border: 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        text-align: right;
+      }
+
+      .responsive-stack td::before {
+        content: attr(data-label);
+        font-weight: 700;
+        color: var(--ink);
+        text-align: left;
+        flex: 0 0 42%;
+      }
+
+      .responsive-stack td.col-lead {
+        display: block;
+        text-align: left;
+        font-size: 1rem;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-subtle);
+        margin-bottom: 6px;
+      }
+
+      .responsive-stack td.col-lead::before {
+        display: none;
+      }
+
+      .responsive-stack .td-highlight {
+        background: transparent;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .btn-primary,
+      .btn-secondary {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="3" y="3" width="58" height="58" rx="13" fill="#1D4ED8"/>
+          <rect x="12" y="13" width="40" height="28" rx="4" fill="#FFFFFF"/>
+          <rect x="12" y="13" width="40" height="9" rx="4" fill="#DBEAFE"/>
+          <line x1="12" y1="22" x2="52" y2="22" stroke="#1D4ED8" stroke-width="2"/>
+          <line x1="12" y1="29" x2="52" y2="29" stroke="#CBD5E1" stroke-width="1.5"/>
+          <line x1="12" y1="35" x2="52" y2="35" stroke="#CBD5E1" stroke-width="1.5"/>
+          <line x1="26" y1="13" x2="26" y2="41" stroke="#CBD5E1" stroke-width="1.5"/>
+          <circle cx="46" cy="46" r="11" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5"/>
+          <path d="M46 40v10m0 0l-4-4m4 4l4-4" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>TableDrop</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#platforms">Platforms</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Export social comments and reviews to clean spreadsheets</h1>
+          <p class="lead-definition">
+            TableDrop is a Chrome and Firefox extension that exports comments, nested replies, posts, and reviews from TikTok, Instagram, YouTube, Facebook, and Google Maps into CSV, Excel (XLSX), or JSON files in one click. Everything runs locally in your open tab with unlimited preview, 250 free exported rows each month, and no account required.
+          </p>
+          <ul class="fact-bar" aria-label="Core specifications">
+            <li><span class="fact-dot" aria-hidden="true"></span>5 supported platforms</li>
+            <li><span class="fact-dot" aria-hidden="true"></span>250 free rows/month</li>
+            <li><span class="fact-dot" aria-hidden="true"></span>Nested replies included free</li>
+            <li><span class="fact-dot" aria-hidden="true"></span>UTF-8 BOM for Excel</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#privacy">Read privacy policy</a>
+            <a class="btn-secondary" href="#pricing">View plans and limits</a>
+          </div>
+        </div>
+
+        <div class="sheet" aria-label="Sample TableDrop export preview">
+          <div class="sheet-bar">
+            <span class="sheet-title">Sample output: 4 rows (1 nested reply, 1 owner response)</span>
+            <div class="format-tabs" role="tablist" aria-label="Output format preview">
+              <button class="format-tab" type="button" role="tab" aria-selected="true" data-tab="table">Table</button>
+              <button class="format-tab" type="button" role="tab" aria-selected="false" data-tab="csv">CSV</button>
+              <button class="format-tab" type="button" role="tab" aria-selected="false" data-tab="json">JSON</button>
+            </div>
+          </div>
+
+          <div id="panel-table" class="sheet-scroll" role="tabpanel">
+            <table class="sheet-table">
+              <thead>
+                <tr>
+                  <th>platform</th>
+                  <th>author</th>
+                  <th>text</th>
+                  <th>rating / likes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>youtube</td>
+                  <td>@nadia_ops</td>
+                  <td>Does the Excel export keep Arabic text intact?</td>
+                  <td>42</td>
+                </tr>
+                <tr>
+                  <td>youtube</td>
+                  <td><span class="reply-indent">|_</span>@host_channel</td>
+                  <td>Yes, UTF-8 BOM is written automatically (parent_id linked).</td>
+                  <td>19</td>
+                </tr>
+                <tr>
+                  <td>tiktok</td>
+                  <td>@sara_dubai</td>
+                  <td dir="auto">المنتج ممتاز والتوصيل سريع جداً!</td>
+                  <td>128</td>
+                </tr>
+                <tr>
+                  <td>google_maps</td>
+                  <td>Kenji Takahashi</td>
+                  <td>Full expanded review text plus owner reply: "Thank you for visiting!"</td>
+                  <td>5★</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <pre id="panel-csv" class="sheet-code" role="tabpanel" hidden>"id","platform","item_type","parent_id","reply_depth","author","text","rating","likes","owner_response"
+"yt_901","youtube","comment","","0","@nadia_ops","Does the Excel export keep Arabic text intact?","","42",""
+"yt_902","youtube","reply","yt_901","1","@host_channel","Yes, UTF-8 BOM is written automatically.","", "19",""
+"tt_410","tiktok","comment","","0","@sara_dubai","المنتج ممتاز والتوصيل سريع جداً!","","128",""
+"gm_204","google_maps","review","","0","Kenji Takahashi","Full expanded review text.","5","7","Thank you for visiting!"</pre>
+
+          <pre id="panel-json" class="sheet-code" role="tabpanel" hidden>[
+  {
+    "id": "yt_901",
+    "platform": "youtube",
+    "item_type": "comment",
+    "parent_id": "",
+    "reply_depth": 0,
+    "author": "@nadia_ops",
+    "text": "Does the Excel export keep Arabic text intact?",
+    "likes": "42"
+  },
+  {
+    "id": "yt_902",
+    "platform": "youtube",
+    "item_type": "reply",
+    "parent_id": "yt_901",
+    "reply_depth": 1,
+    "author": "@host_channel",
+    "text": "Yes, UTF-8 BOM is written automatically.",
+    "likes": "19"
+  }
+]</pre>
+
+          <div class="sheet-foot">
+            <span>UTF-8 BOM CSV, native XLSX, and UTF-8 JSON</span>
+            <span>Local tab processing only</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="section">
+      <div class="wrap">
+        <h2>Five platforms, one consistent 15-column spreadsheet</h2>
+        <p class="section-intro">
+          Social media managers, local SEO agencies, creators running giveaways, and researchers use TableDrop to export Instagram comments, save YouTube comments to CSV, and run a Google Maps review exporter without installing five separate extensions or pasting cookies into cloud dashboards.
+        </p>
+
+        <div class="platform-grid">
+          <article class="platform-row">
+            <h3 class="platform-name">YouTube comments to CSV, Excel, or JSON</h3>
+            <p class="platform-desc">Captures top-level viewer comments and nested reply threads with <code>parent_id</code> and <code>reply_depth</code> on both free and paid plans, with no red button injected onto the video page.</p>
+          </article>
+          <article class="platform-row">
+            <h3 class="platform-name">Export Instagram comments and replies</h3>
+            <p class="platform-desc">Extracts post and reel comments with handles, timestamps, like counts, and nested replies directly from the toolbar popup with no Instagram password or third-party account.</p>
+          </article>
+          <article class="platform-row">
+            <h3 class="platform-name">Google Maps review exporter</h3>
+            <p class="platform-desc">Auto-expands collapsed "More" buttons during scanning so long customer reviews, star ratings, timestamps, and business owner replies download in full.</p>
+          </article>
+          <article class="platform-row">
+            <h3 class="platform-name">TikTok comments exporter</h3>
+            <p class="platform-desc">Exports TikTok video comments and replies with UTF-8 BOM encoding and formula-injection sanitization so Arabic, Japanese, Chinese, Cyrillic, and emoji text open accurately in Excel.</p>
+          </article>
+          <article class="platform-row platform-row-wide">
+            <h3 class="platform-name">Facebook comments and nested replies</h3>
+            <p class="platform-desc">Reads visible post comments and nested replies strictly when you click Scan page, with pause/resume controls, in-memory ID deduplication, and zero page-blocking overlays.</p>
+          </article>
+        </div>
+
+        <div class="schema-list">
+          <p><strong>Standardized 15-column export schema across every platform:</strong></p>
+          <div class="schema-cols">
+            <code>id</code>
+            <code>platform</code>
+            <code>item_type</code>
+            <code>parent_id</code>
+            <code>reply_depth</code>
+            <code>author</code>
+            <code>author_handle</code>
+            <code>text</code>
+            <code>rating</code>
+            <code>likes</code>
+            <code>replies_count</code>
+            <code>published_at</code>
+            <code>owner_response</code>
+            <code>source_url</code>
+            <code>captured_at</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="section section-alt">
+      <div class="wrap">
+        <h2>How TableDrop compares to other exporters</h2>
+        <p class="section-intro">
+          Pricing and feature details below reflect public vendor pricing pages and Chrome Web Store listings verified on 2026-11-26.
+        </p>
+
+        <div class="data-table-wrap">
+          <table class="data-table responsive-stack">
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Nested replies on free</th>
+                <th>Account required for free</th>
+                <th>Where extraction runs</th>
+                <th>Entry paid pricing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-lead td-highlight">TableDrop</td>
+                <td class="td-highlight" data-label="Nested replies on free"><span class="status-yes">Included free</span> (250 rows/mo)</td>
+                <td class="td-highlight" data-label="Account required">No login needed</td>
+                <td class="td-highlight" data-label="Execution">100% local in active tab</td>
+                <td class="td-highlight" data-label="Entry paid pricing">$9/mo Pro (10k rows) or $9 one-time (3k rows)</td>
+              </tr>
+              <tr>
+                <td class="col-lead">InsightSocial</td>
+                <td data-label="Nested replies on free">Depends on platform</td>
+                <td data-label="Account required">Account required for export</td>
+                <td data-label="Execution">Extension + cloud dashboard</td>
+                <td data-label="Entry paid pricing">$9.99/mo Pro (10k rows); $49/mo Studio</td>
+              </tr>
+              <tr>
+                <td class="col-lead">ExportComments</td>
+                <td data-label="Nested replies on free">Locked behind PRO toggle</td>
+                <td data-label="Account required">Web form + account for full use</td>
+                <td data-label="Execution">Remote cloud servers</td>
+                <td data-label="Entry paid pricing">$30 / 3-day pass; $50/mo Premium</td>
+              </tr>
+              <tr>
+                <td class="col-lead">Thunderbit</td>
+                <td data-label="Nested replies on free">Credit-metered AI scrape</td>
+                <td data-label="Account required">Account required</td>
+                <td data-label="Execution">Extension + AI cloud credits</td>
+                <td data-label="Entry paid pricing">Credit plans from $9/mo (billed annually)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-footnote">
+          TableDrop is an independent tool and is not affiliated with TikTok, Instagram, YouTube, Facebook, Google, InsightSocial, ExportComments, or Thunderbit.
+        </p>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="wrap">
+        <h2>Upfront pricing and billing terms</h2>
+        <p class="section-intro">
+          Previewing and filtering captured rows in the popup is unlimited and never deducts from your allowance. Your monthly row counter only updates when you click Download.
+        </p>
+
+        <div class="data-table-wrap">
+          <table class="data-table responsive-stack">
+            <thead>
+              <tr>
+                <th>Plan</th>
+                <th>Price</th>
+                <th>Export allowance</th>
+                <th>Included features and billing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-lead">Free</td>
+                <td data-label="Price">$0 / month</td>
+                <td data-label="Export allowance">250 rows / month</td>
+                <td data-label="Included">Unlimited local preview, all 5 platforms, nested replies, expanded Google Maps reviews, CSV/XLSX/JSON. No account required.</td>
+              </tr>
+              <tr>
+                <td class="col-lead">Pro</td>
+                <td data-label="Price">$9 / month</td>
+                <td data-label="Export allowance">10,000 rows / month</td>
+                <td data-label="Included">Monthly Stripe subscription. Cancel in one click anytime in the Stripe Customer Portal.</td>
+              </tr>
+              <tr>
+                <td class="col-lead">Agency</td>
+                <td data-label="Price">$29 / month</td>
+                <td data-label="Export allowance">100,000 rows / month</td>
+                <td data-label="Included">Built for multi-client local SEO and social media reporting teams. Self-serve Stripe billing portal.</td>
+              </tr>
+              <tr>
+                <td class="col-lead">One-Time Pack</td>
+                <td data-label="Price">$9 one-time</td>
+                <td data-label="Export allowance">3,000 rows (never expire)</td>
+                <td data-label="Included">Single payment via Stripe Checkout for occasional giveaways or audits. No recurring charge.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="table-footnote">
+          <strong>Seller and refund terms:</strong> TableDrop is published and supported by Ben (EU/Bulgaria independent developer, contact <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>). Subscriptions renew monthly until canceled in the Stripe Customer Portal. If an export fails due to a confirmed platform parser issue within 14 days of purchase, email support for a prompt fix or full refund.
+        </p>
+      </div>
+    </section>
+
+    <section id="privacy" class="section section-alt">
+      <div class="wrap">
+        <h2>Privacy Policy</h2>
+        <p class="section-intro">
+          Effective date: 2026-11-26. Applies to TableDrop: Social &amp; Review Exporter for Chrome and Firefox.
+        </p>
+
+        <div class="privacy-grid">
+          <div class="prose">
+            <div class="limited-use-box">
+              <strong>Chrome Web Store Limited Use disclosure</strong>
+              <p>
+                TableDrop's use and transfer of information received from browser APIs adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements. Scraped page content is processed solely on your device at your request and is never transmitted to, stored on, or sold by our servers or any third party.
+              </p>
+            </div>
+
+            <h3>1. Local-only processing of page content</h3>
+            <p>
+              All DOM reading, nested reply linking, Google Maps "More" expansion, ID deduplication, table filtering, and CSV, Excel (XLSX), or JSON file generation execute strictly inside your browser on your device when you click <strong>Scan page</strong> or <strong>Download</strong>. TableDrop never runs background crawlers, never tracks your browsing history, and never uploads comments, reviews, usernames, or page HTML to external servers.
+            </p>
+
+            <h3>2. What TableDrop stores in browser storage</h3>
+            <p>
+              TableDrop uses <code>chrome.storage.local</code> (or <code>browser.storage.local</code> in Firefox) solely on your device to keep:
+            </p>
+            <ul>
+              <li>Your interface preferences (light or dark theme, default export format, auto-scroll step setting, and optional attribution toggle).</li>
+              <li>Your local monthly exported row count and remaining one-time pack balance.</li>
+              <li>Your most recently scanned preview table until you click <strong>Clear</strong> or uninstall the extension.</li>
+            </ul>
+
+            <h3>3. Minimal browser permissions explained</h3>
+            <ul>
+              <li><code>activeTab</code>: Grants temporary read access to the active tab URL and visible DOM only after you click the TableDrop toolbar icon. No broad host permissions are requested.</li>
+              <li><code>scripting</code>: Runs the local table extractor in the active tab only when you click <strong>Scan page</strong>. TableDrop injects zero persistent content scripts, ads, or floating overlays.</li>
+              <li><code>storage</code>: Saves your local preferences, monthly export counter, and latest preview table in browser storage.</li>
+            </ul>
+
+            <h3>4. Paid plans and Stripe license verification</h3>
+            <p>
+              The free tier makes zero network requests and requires no account. If you choose to buy Pro ($9/month), Agency ($29/month), or the $9 one-time 3,000-row pack, checkout is processed securely by <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe</a>. To unlock or restore a paid plan inside the extension, TableDrop sends only a random install key or the checkout email you enter to our license check endpoint (<code>income.146-59-68-85.nip.io</code>), which stores a one-way hash of the key and the checkout email solely to verify active purchase status. Exported comments, reviews, and URLs are never included in license checks.
+            </p>
+
+            <h3>5. Data sharing, retention, and your rights</h3>
+            <p>
+              We do not sell, rent, or transfer user data to third parties, advertisers, or data brokers, and we do not use browser data for creditworthiness or lending decisions. Because all captured tables remain on your device, you can delete them immediately at any time by clicking <strong>Clear</strong> in the popup or uninstalling the extension. For GDPR, CCPA, or license-record deletion requests regarding a paid Stripe purchase, email <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>.
+            </p>
+
+            <h3>6. Children's privacy and policy updates</h3>
+            <p>
+              TableDrop is not directed at children under 13 and does not knowingly collect personal data from children. Material updates to this Privacy Policy will be published on this page with an updated effective date.
+            </p>
+          </div>
+
+          <aside class="summary-aside" aria-label="Privacy quick facts">
+            <h3>Privacy at a glance</h3>
+            <dl>
+              <dt>Scraped content uploaded?</dt>
+              <dd>Never. 100% local in your browser tab.</dd>
+              <dt>Account required to start?</dt>
+              <dd>No. Zero login for preview and free exports.</dd>
+              <dt>Host permissions requested?</dt>
+              <dd>None. Uses <code>activeTab</code>, <code>scripting</code>, and <code>storage</code> only.</dd>
+              <dt>Ads or injected page UI?</dt>
+              <dd>None. Runs strictly from the toolbar popup.</dd>
+              <dt>Analytics or tracking SDKs?</dt>
+              <dd>None embedded in the extension.</dd>
+              <dt>Privacy &amp; data requests</dt>
+              <dd><a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a></dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3>How do I save YouTube comments to CSV with nested replies for free?</h3>
+            <p>Open any YouTube video, click the TableDrop toolbar icon, click Scan page, and click Download CSV. TableDrop captures both top-level comments and nested replies with <code>parent_id</code> and <code>reply_depth</code> columns on the free 250-row monthly plan.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Which Chrome extension can export Instagram comments and TikTok comments without login?</h3>
+            <p>TableDrop exports comments and replies from Instagram posts, reels, and TikTok videos directly from your active browser tab without requiring a Google sign-in, third-party account, or pasted session cookies.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Does the Google Maps review exporter expand long reviews and owner replies?</h3>
+            <p>Yes. When scanning a Google Maps place listing, TableDrop clicks collapsed "More" links on visible reviews so the complete review text, star rating, timestamp, and business <code>owner_response</code> are written into your CSV, Excel, or JSON file.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Does TableDrop keep Arabic, Japanese, Cyrillic, and emoji comments intact in Excel?</h3>
+            <p>Yes. CSV exports include a leading UTF-8 BOM (<code>\uFEFF</code>) with RFC-4180 quoting and spreadsheet formula sanitization, and XLSX exports build native UTF-8 workbooks so non-Latin scripts and emojis display cleanly in Microsoft Excel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="support" class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-meta">
+        <p><strong>TableDrop: Social &amp; Review Exporter</strong> (v1.0.0)</p>
+        <p>Support, selector updates, privacy requests, and billing help: <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Top</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.format-tab');
+      var panels = {
+        table: document.getElementById('panel-table'),
+        csv: document.getElementById('panel-csv'),
+        json: document.getElementById('panel-json')
+      };
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-tab');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+          });
+          Object.keys(panels).forEach(function (k) {
+            if (panels[k]) panels[k].hidden = k !== key;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
