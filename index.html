@@ -22,6 +22,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "TableDrop: Social & Review Exporter",
+    "installUrl": "https://addons.mozilla.org/firefox/addon/tabledrop-social-review-export/",
     "applicationCategory": "BrowserApplication",
     "operatingSystem": "Chrome, Firefox",
     "url": "https://benthepythondev00.github.io/tabledrop-extension/",
@@ -288,6 +289,8 @@
       align-items: center;
       gap: 14px;
     }
+
+    .availability { font-size: 0.92rem; color: var(--ink-secondary); margin: 14px 0 0; }
 
     .btn-primary {
       display: inline-flex;
@@ -759,6 +762,8 @@
         padding: 38px 0;
       }
 
+      .hero-actions a { padding-inline: 10px; }
+
       .nav-links {
         gap: 8px 12px;
         font-size: 0.84rem;
@@ -879,7 +884,7 @@
         <div>
           <h1>Export social comments and reviews to clean spreadsheets</h1>
           <p class="lead-definition">
-            TableDrop is a Chrome and Firefox extension that exports comments, nested replies, posts, and reviews from TikTok, Instagram, YouTube, Facebook, and Google Maps into CSV, Excel (XLSX), or JSON files in one click. Everything runs locally in your open tab with unlimited preview, 250 free exported rows each month, and no account required.
+            Save comments, nested replies and reviews from TikTok, Instagram, YouTube, Facebook and Google Maps as CSV, Excel or JSON. Preview the rows in your tab without an account.
           </p>
           <ul class="fact-bar" aria-label="Core specifications">
             <li><span class="fact-dot" aria-hidden="true"></span>5 supported platforms</li>
@@ -888,9 +893,10 @@
             <li><span class="fact-dot" aria-hidden="true"></span>UTF-8 BOM for Excel</li>
           </ul>
           <div class="hero-actions">
-            <a class="btn-primary" href="#privacy">Read privacy policy</a>
-            <a class="btn-secondary" href="#pricing">View plans and limits</a>
+            <a class="btn-primary" href="https://addons.mozilla.org/firefox/addon/tabledrop-social-review-export/">Install for Firefox</a>
+            <a class="btn-secondary" href="#pricing">Plans and limits</a>
           </div>
+          <p class="availability">Available on Firefox Add-ons. No Chrome Web Store listing yet. <a href="#privacy">Read privacy policy</a></p>
         </div>
 
         <div class="sheet" aria-label="Sample TableDrop export preview">
@@ -1248,6 +1254,7 @@
         <p>Cancel a paid plan yourself: <a href="support.html#cancel">steps and Stripe billing page</a></p>
       </div>
       <div class="footer-links">
+        <a href="https://addons.mozilla.org/firefox/addon/tabledrop-social-review-export/">Firefox Add-ons</a>
         <a href="#top">Top</a>
         <a href="#platforms">Platforms</a>
         <a href="#pricing">Pricing</a>
